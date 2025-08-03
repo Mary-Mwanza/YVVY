@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Elegant Leather Tote",
+    "price": 120,
+    "image": "1.png",
+    "category": "bags",
+    "description": "Luxury leather tote with YVVY design."
+  },
+  {
+    "id": 2,
+    "name": "YVVY Minimalist Clutch",
+    "price": 85,
+    "image": "2.png",
+    "category": "bags",
+    "description": "Sleek, stylish, and compact."
+  },
+  
+  {
+    "id": 3,
+    "name": "YVVY Classic Satchel",
+    "price": 150,
+    "image": "3.png",
+    "category": "bags",
+    "description": "Timeless satchel with YVVY branding."
+  },
+  {
+    "id": 4,
+    "name": "YVVY Urban Backpack",
+    "price": 110,
+    "image": "4.png",
+    "category": "bags",
+    "description": "Functional and stylish urban backpack."
+  },
+  {
+    "id": 5,
+    "name": "YVVY Crossbody Bag",
+    "price": 95,
+    "image": "5.png",
+    "category": "bags",
+    "description": "Versatile crossbody bag for everyday use."
+  },
+  {
+    "id": 6,
+    "name": "YVVY Travel Duffel",
+    "price": 140,
+    "image": "6.png",
+    "category": "bags",
+    "description": "Spacious duffel bag for travel enthusiasts."
+  },
+  {
+    "id": 7,
+    "name": "YVVY Phone Wallet",
+    "price": 45,
+    "image": "7.png",
+    "category": "bags",
+    "description": "Compact wallet with phone holder."
+  },
+  {
+    "id": 8,
+    "name": "YVVY Keychain Pouch",
+    "price": 30,
+    "image": "8.png",
+    "category": "bags",
+    "description": "Stylish keychain pouch for essentials."
+  },
+  {
+    "id": 9,
+    "name": "YVVY Laptop Sleeve",
+    "price": 70,
+    "image": "9.png",
+    "category": "bags",
+    "description": "Protective sleeve for laptops with YVVY design."
+  },
+  {
+    "id": 10,
+    "name": "YVVY Weekend Bag",
+    "price": 130,
+    "image": "10.png",
+    "category": "bags",
+    "description": "Perfect weekend bag with ample space."
+  }
+]

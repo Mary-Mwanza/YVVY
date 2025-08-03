@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>YVVY | Cart</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/fav1.png" type="image/png" />
+  </head>
+  <body>
+    <header class="navbar">
+     <div class="logo">YVVY</div>
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="hero-icons">
+          <a href="account.html">Account</a>
+        <a href="checkout.html" class="btn">Checkout</a>
+      </div>
+    </header>
+    
+    <section class="cart">
+      <h2>Your Cart</h2>
+
+      <div id="cart-items" class="cart-items"></div>
+
+      <p><strong>Total:</strong> <span id="cart-total">$0</span></p>
+      <a href="checkout.html" class="btn">Proceed to Checkout</a>
+    </section>
+
+    <script src="script.js"></script>
+<script>
+  renderCart(); // Display items
+  updateCartCount(); // Show count in icon if present
+</script>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

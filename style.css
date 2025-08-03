@@ -1,0 +1,406 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", sans-serif;
+  background-color: #fdfdfd;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  background-color: rgb(255, 254, 254);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+  border:#111
+}
+
+.navbar .logo {
+  width: 120px; 
+  height: 40px;
+  background-image: url("images/fav1.png"); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-size: 0; 
+}
+
+.navbar nav a {
+  color: black;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar nav a:hover {
+  color: #ccc;
+}
+
+.sticky-navbar {
+  position: sticky;
+  top: 2px;
+  background: #ffffff;
+  display: none;
+  justify-content: center;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem;
+  z-index: 499;
+}
+
+.sticky-navbar.visible {
+  display: flex;
+}
+
+.sticky-navbar nav a {
+  color: #333;
+  margin: 0 2rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero-section {
+  background-image: url("images/6.png");
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+}
+.hero-menu a,
+.hero-icons a {
+  margin: 0 1rem;
+  color: black;
+  text-decoration: none;
+  font-weight: 300;
+}
+.btn-discover {
+  padding: 0.5rem 1.2rem;
+  /* border: 1px solid white; */
+  color: white;
+  text-decoration: none;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+  align-items: center;
+  border-radius: 4px;
+  
+}
+
+.btn-discover:hover {
+  background: rgb(20, 38, 73);
+  color: rgb(255, 255, 255);
+}
+.btn {
+  padding: 0.7rem 1.5rem;
+  background-color: rgb(206, 104, 45);
+  color: white;
+  border: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #5e2d11;
+}
+
+/* Product Grid */
+.products,
+.featured {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.products h2,
+.featured h2 {
+  font-size: 32px;
+  margin-bottom: 2rem;
+}
+
+.product-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  width: 250px;
+  /* padding: 1rem; */
+  border-radius: 10px;
+  background-color: white;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-card h3 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.product-card p {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Product Detail */
+.product-detail {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-detail img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-detail .info {
+  max-width: 400px;
+}
+
+.product-detail .info h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.product-detail .info p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* Cart Page */
+.cart {
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+.cart h2 {
+  font-size: 28px;
+  margin-bottom: 1rem;
+}
+
+.cart ul {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.cart ul li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart p {
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+/* Checkout */
+.checkout {
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+.checkout h2 {
+  font-size: 28px;
+  margin-bottom: 1rem;
+}
+
+.checkout form {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout label {
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.checkout input,
+.checkout select {
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.checkout button {
+  margin-top: 1rem;
+}
+.filters {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.filters button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  background-color: #ddd;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.filters button:hover {
+  background-color: #ccc;
+}
+
+.filters button.active {
+  background-color: black;
+  color: white;
+  text-decoration: underline;
+}
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 1.5rem;
+}
+
+.cart-item-img {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-details h3 {
+  margin-bottom: 0.5rem;
+}
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.quantity-control button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 0.2rem 0.6rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.product-detail {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.product-gallery {
+  flex: 1;
+}
+
+.main-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.thumbnails img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 2px solid transparent;
+}
+
+.thumbnails img:hover {
+  border-color: #555;
+}
+
+.info {
+  flex: 1;
+}
+
+.info select {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+.reviews {
+  margin-top: 2rem;
+}
+
+.reviews ul {
+  list-style: none;
+  padding: 0;
+}
+
+.reviews li {
+  margin-bottom: 0.5rem;
+}
